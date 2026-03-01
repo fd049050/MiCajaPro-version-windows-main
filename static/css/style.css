@@ -1,0 +1,114 @@
+/* ==============================
+   ESTILO GENERAL DEL SISTEMA
+============================== */
+
+body {
+    background: #f5f6fa;
+}
+
+.card {
+    border-radius: 15px;
+}
+
+h1,
+h2,
+h3 {
+    font-weight: 700;
+}
+
+.balance-box {
+    font-size: 1.3rem;
+    padding: 15px;
+    border-radius: 10px;
+    color: white;
+}
+
+.pos {
+    background: #4cd137;
+}
+
+.neg {
+    background: #e84118;
+}
+
+.btn {
+    border-radius: 10px !important;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.nav-link.active {
+    font-weight: bold;
+    color: #4cd137 !important;
+}
+
+.nav-link {
+    transition: 0.2s;
+}
+
+.nav-link:hover {
+    color: #4cd137 !important;
+}
+
+.btn-outline-secondary {
+  border: 1px solid #cfcfcf;
+  background: transparent;
+  color: #444;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.btn-outline-secondary:hover {
+  background: #f0f0f0;
+}
+
+.btn-logout {
+    border: none;
+    background: #ddd;
+    color: #333;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.btn-logout:hover {
+    background: #cfcfcf;
+}
+
+.btn-logout:active {
+    background: #a0a0a0;
+    color: white;
+}
+
+
+/* ==============================
+   LOGIN / REGISTER – SOLO PARA ESAS PÁGINAS
+============================== */
+
+.login-body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background: linear-gradient(135deg, #f5f6fa 0%, #dcdde1 100%);
+}
+
+.login-card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+}
+
+label {
+    font-weight: 600;
+    color: #555;
+}

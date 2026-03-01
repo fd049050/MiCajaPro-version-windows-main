@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><title>Editar Ingreso</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head><body class="container py-5">
+<h2>Editar Ingreso</h2>
+<form action="/actualizar_ingreso/{{ ingreso.id }}" method="POST">
+    <div class="mb-3"><input type="text" name="descripcion" class="form-control" value="{{ ingreso.descripcion }}" required></div>
+    <div class="mb-3"><input type="number" step="0.01" name="monto" class="form-control" value="{{ ingreso.monto }}" required></div>
+    <div class="mb-3"><input type="date" name="fecha" class="form-control" value="{{ ingreso.fecha }}" required></div>
+    <div class="mb-3">
+        <select name="categoria_id" class="form-select">
+            <option value="">Sin categoría</option>
+            {% for c in categorias %}
+                <option value="{{ c.id }}" {% if c.id == ingreso.categoria_id %}selected{% endif %}>{{ c.nombre }}</option>
+            {% endfor %}
+        </select>
+    </div>
+    <button class="btn btn-success">Guardar</button>
+    <a href="/" class="btn btn-secondary">Cancelar</a>
+</form>
+</body></html>
